@@ -1,0 +1,536 @@
+{
+  "solution": {
+    "routes": [
+      {
+        "truck_id": "v0",
+        "stops": [
+          {
+            "station_id": "a",
+            "pickup": 6,
+            "edge_ids": []
+          },
+          {
+            "station_id": "d",
+            "drop": 6,
+            "edge_ids": [
+              "A_X",
+              "X_C",
+              "C_D"
+            ]
+          }
+        ]
+      },
+      {
+        "truck_id": "v1",
+        "stops": [
+          {
+            "station_id": "b",
+            "pickup": 6,
+            "edge_ids": []
+          },
+          {
+            "station_id": "d",
+            "drop": 6,
+            "edge_ids": [
+              "B_D"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "unmet_target": 0,
+    "target_coverage": 1.0,
+    "makespan_minutes": 8.0,
+    "distance_km": 4.9,
+    "vehicle_minutes": 11.0,
+    "reroute_count": 0,
+    "complete": true,
+    "final_stock": {
+      "a": 0,
+      "b": 0,
+      "d": 150
+    },
+    "routes": [
+      {
+        "truck_id": "v0",
+        "edge_ids": [
+          "A_X",
+          "X_C",
+          "C_D"
+        ],
+        "traversals": [
+          {
+            "edge_id": "A_X",
+            "depart_minute": 0.0,
+            "arrive_minute": 2.0
+          },
+          {
+            "edge_id": "X_C",
+            "depart_minute": 2.0,
+            "arrive_minute": 5.0
+          },
+          {
+            "edge_id": "C_D",
+            "depart_minute": 5.0,
+            "arrive_minute": 8.0
+          }
+        ],
+        "visits": [
+          {
+            "station_id": "a",
+            "at_minute": 0.0,
+            "pickup": 6,
+            "drop": 0,
+            "load_after": 6,
+            "edges_traversed": 0
+          },
+          {
+            "station_id": "d",
+            "at_minute": 8.0,
+            "pickup": 0,
+            "drop": 6,
+            "load_after": 0,
+            "edges_traversed": 3
+          }
+        ],
+        "minutes": 8.0,
+        "distance_km": 3.4000000000000004,
+        "load": 0,
+        "reroutes": [],
+        "unserved_stops": []
+      },
+      {
+        "truck_id": "v1",
+        "edge_ids": [
+          "B_D"
+        ],
+        "traversals": [
+          {
+            "edge_id": "B_D",
+            "depart_minute": 0.0,
+            "arrive_minute": 3.0
+          }
+        ],
+        "visits": [
+          {
+            "station_id": "b",
+            "at_minute": 0.0,
+            "pickup": 6,
+            "drop": 0,
+            "load_after": 6,
+            "edges_traversed": 0
+          },
+          {
+            "station_id": "d",
+            "at_minute": 3.0,
+            "pickup": 0,
+            "drop": 6,
+            "load_after": 0,
+            "edges_traversed": 1
+          }
+        ],
+        "minutes": 3.0,
+        "distance_km": 1.5,
+        "load": 0,
+        "reroutes": [],
+        "unserved_stops": []
+      }
+    ]
+  },
+  "initial_plan": {
+    "routes": [
+      {
+        "truck_id": "v0",
+        "stops": [
+          {
+            "station_id": "a",
+            "pickup": 6
+          },
+          {
+            "station_id": "d",
+            "drop": 6
+          }
+        ]
+      },
+      {
+        "truck_id": "v1",
+        "stops": [
+          {
+            "station_id": "b",
+            "pickup": 6
+          },
+          {
+            "station_id": "d",
+            "drop": 6
+          }
+        ]
+      }
+    ]
+  },
+  "baseline": {
+    "unmet_target": 0,
+    "target_coverage": 1.0,
+    "makespan_minutes": 8.0,
+    "distance_km": 4.9,
+    "vehicle_minutes": 11.0,
+    "reroute_count": 0,
+    "complete": true,
+    "final_stock": {
+      "a": 0,
+      "b": 0,
+      "d": 150
+    },
+    "routes": [
+      {
+        "truck_id": "v0",
+        "edge_ids": [
+          "A_X",
+          "X_C",
+          "C_D"
+        ],
+        "traversals": [
+          {
+            "edge_id": "A_X",
+            "depart_minute": 0.0,
+            "arrive_minute": 2.0
+          },
+          {
+            "edge_id": "X_C",
+            "depart_minute": 2.0,
+            "arrive_minute": 5.0
+          },
+          {
+            "edge_id": "C_D",
+            "depart_minute": 5.0,
+            "arrive_minute": 8.0
+          }
+        ],
+        "visits": [
+          {
+            "station_id": "a",
+            "at_minute": 0.0,
+            "pickup": 6,
+            "drop": 0,
+            "load_after": 6,
+            "edges_traversed": 0
+          },
+          {
+            "station_id": "d",
+            "at_minute": 8.0,
+            "pickup": 0,
+            "drop": 6,
+            "load_after": 0,
+            "edges_traversed": 3
+          }
+        ],
+        "minutes": 8.0,
+        "distance_km": 3.4000000000000004,
+        "load": 0,
+        "reroutes": [],
+        "unserved_stops": []
+      },
+      {
+        "truck_id": "v1",
+        "edge_ids": [
+          "B_D"
+        ],
+        "traversals": [
+          {
+            "edge_id": "B_D",
+            "depart_minute": 0.0,
+            "arrive_minute": 3.0
+          }
+        ],
+        "visits": [
+          {
+            "station_id": "b",
+            "at_minute": 0.0,
+            "pickup": 6,
+            "drop": 0,
+            "load_after": 6,
+            "edges_traversed": 0
+          },
+          {
+            "station_id": "d",
+            "at_minute": 3.0,
+            "pickup": 0,
+            "drop": 6,
+            "load_after": 0,
+            "edges_traversed": 1
+          }
+        ],
+        "minutes": 3.0,
+        "distance_km": 1.5,
+        "load": 0,
+        "reroutes": [],
+        "unserved_stops": []
+      }
+    ]
+  },
+  "baseline_solution": {
+    "routes": [
+      {
+        "truck_id": "v0",
+        "stops": [
+          {
+            "station_id": "a",
+            "pickup": 6,
+            "edge_ids": []
+          },
+          {
+            "station_id": "d",
+            "drop": 6,
+            "edge_ids": [
+              "A_X",
+              "X_C",
+              "C_D"
+            ]
+          }
+        ]
+      },
+      {
+        "truck_id": "v1",
+        "stops": [
+          {
+            "station_id": "b",
+            "pickup": 6,
+            "edge_ids": []
+          },
+          {
+            "station_id": "d",
+            "drop": 6,
+            "edge_ids": [
+              "B_D"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "trace": [
+    {
+      "minute": 0.0,
+      "truck_id": "v0",
+      "reason": "next stop",
+      "node": "A",
+      "target": "A",
+      "edge_ids": [],
+      "expanded": [
+        {
+          "node": "A",
+          "g": 0.0,
+          "h": 0.0,
+          "f": 0.0
+        }
+      ],
+      "latency_ms": 0.016895000044314656,
+      "remaining_on_edge": 0
+    },
+    {
+      "minute": 0.0,
+      "truck_id": "v0",
+      "reason": "next stop",
+      "node": "A",
+      "target": "D",
+      "edge_ids": [
+        "A_X",
+        "X_D"
+      ],
+      "expanded": [
+        {
+          "node": "A",
+          "g": 0.0,
+          "h": 4.0,
+          "f": 4.0
+        },
+        {
+          "node": "X",
+          "g": 2.0,
+          "h": 2.0,
+          "f": 4.0
+        },
+        {
+          "node": "D",
+          "g": 4.0,
+          "h": 0.0,
+          "f": 4.0
+        }
+      ],
+      "latency_ms": 0.024247000055765966,
+      "remaining_on_edge": 0
+    },
+    {
+      "minute": 0.0,
+      "truck_id": "v1",
+      "reason": "next stop",
+      "node": "B",
+      "target": "B",
+      "edge_ids": [],
+      "expanded": [
+        {
+          "node": "B",
+          "g": 0.0,
+          "h": 0.0,
+          "f": 0.0
+        }
+      ],
+      "latency_ms": 0.010976999874401372,
+      "remaining_on_edge": 0
+    },
+    {
+      "minute": 0.0,
+      "truck_id": "v1",
+      "reason": "next stop",
+      "node": "B",
+      "target": "D",
+      "edge_ids": [
+        "B_D"
+      ],
+      "expanded": [
+        {
+          "node": "B",
+          "g": 0.0,
+          "h": 3.0,
+          "f": 3.0
+        },
+        {
+          "node": "D",
+          "g": 3.0,
+          "h": 0.0,
+          "f": 3.0
+        }
+      ],
+      "latency_ms": 0.004337000063969754,
+      "remaining_on_edge": 0
+    },
+    {
+      "minute": 1,
+      "truck_id": "v0",
+      "reason": "closure",
+      "node": "X",
+      "target": "D",
+      "edge_ids": [
+        "X_C",
+        "C_D"
+      ],
+      "expanded": [
+        {
+          "node": "X",
+          "g": 1.0,
+          "h": 2.0,
+          "f": 3.0
+        },
+        {
+          "node": "A",
+          "g": 3.0,
+          "h": 4.0,
+          "f": 7.0
+        },
+        {
+          "node": "C",
+          "g": 4.0,
+          "h": 3.0,
+          "f": 7.0
+        },
+        {
+          "node": "D",
+          "g": 7.0,
+          "h": 0.0,
+          "f": 7.0
+        }
+      ],
+      "latency_ms": 0.009343999863631325,
+      "remaining_on_edge": 1.0
+    }
+  ],
+  "history": [
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004,
+    3.50004
+  ],
+  "fallback": false,
+  "runtime_ms": 30.591844999889872,
+  "seed": 42,
+  "population": 32,
+  "generations": 80
+}

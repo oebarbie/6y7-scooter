@@ -1,0 +1,9 @@
+easy_daytime_s11 40 mean km 13.97 mean ms 14.6
+easy_daytime_s11 80 mean km 13.97 mean ms 27.0
+easy_daytime_s11 160 mean km 13.97 mean ms 55.8
+medium_morning_s11 40 mean km 59.64 mean ms 38.3
+medium_morning_s11 80 mean km 58.48 mean ms 77.0
+medium_morning_s11 160 mean km 57.69 mean ms 125.2
+hard_evening_s11 40 mean km 203.03 mean ms 216.0
+hard_evening_s11 80 mean km 189.74 mean ms 234.7
+hard_evening_s11 160 mean km 182.22 mean ms 377.9

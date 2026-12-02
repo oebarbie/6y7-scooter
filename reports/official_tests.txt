@@ -1,0 +1,18 @@
+test_custom_generation_has_all_periods_and_no_mix (test_benchmark.GeneratorTests.test_custom_generation_has_all_periods_and_no_mix) ... ok
+test_generation_is_deterministic (test_benchmark.GeneratorTests.test_generation_is_deterministic) ... ok
+test_published_corpus_and_checksums (test_benchmark.GeneratorTests.test_published_corpus_and_checksums) ... ok
+test_arrival_after_period_deadline_is_invalid (test_benchmark.GraphEvaluatorTests.test_arrival_after_period_deadline_is_invalid) ... ok
+test_detour_and_actual_traversal_times (test_benchmark.GraphEvaluatorTests.test_detour_and_actual_traversal_times) ... ok
+test_invalid_case_constraints (test_benchmark.GraphEvaluatorTests.test_invalid_case_constraints) ... ok
+test_reference_answers (test_benchmark.GraphEvaluatorTests.test_reference_answers) ... ok
+test_rejects_submitted_path_into_closed_road (test_benchmark.GraphEvaluatorTests.test_rejects_submitted_path_into_closed_road) ... ok
+test_stock_is_replayed_in_time_order (test_benchmark.GraphEvaluatorTests.test_stock_is_replayed_in_time_order) ... ok
+test_travel_uses_period_weights (test_benchmark.GraphEvaluatorTests.test_travel_uses_period_weights) ... ok
+test_unreachable_stop_keeps_load_and_marks_incomplete (test_benchmark.GraphEvaluatorTests.test_unreachable_stop_keeps_load_and_marks_incomplete) ... ok
+test_van_starts_empty_and_enforces_capacity (test_benchmark.GraphEvaluatorTests.test_van_starts_empty_and_enforces_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.510s
+
+OK
+Generated 21 cases: {'easy': 4, 'medium': 4, 'hard': 4, 'edge': 9} -> /tmp/tmpurky9tub
